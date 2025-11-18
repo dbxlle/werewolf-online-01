@@ -1,0 +1,27 @@
+{
+  "Villager": {
+    "name": "Villager",
+    "abilities": [],
+    "description": "ชาวบ้าน ธรรมดา",
+    "uses": 0,
+    "privateChat": false
+  },
+  "Seer": {
+    "name": "Seer",
+    "abilities": [
+      "reveal"
+    ],
+    "description": "ดูบทบาทของคนๆ หนึ่งในตอนกลางคืน",
+    "uses": 3,
+    "privateChat": true
+  },
+  "Werewolf": {
+    "name": "Werewolf",
+    "abilities": [
+      "kill"
+    ],
+    "description": "กลางคืนสามารถกำจัดเป้าหมายได้",
+    "uses": 99,
+    "privateChat": true
+  }
+}
